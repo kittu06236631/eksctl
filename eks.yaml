@@ -9,6 +9,6 @@ metadata:
 
 managedNodeGroups:
 - name: spot
-  instanceTypes: ["t3.large","t3a.large","m5.large","m5a.large"]
+  instanceTypes: ["t3.small"]
   spot: true
   desiredCapacity: 2
